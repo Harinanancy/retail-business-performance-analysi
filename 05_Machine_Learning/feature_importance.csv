@@ -1,0 +1,86 @@
+Feature,Importance
+num__Sales,0.5818216817926299
+num__Discount,0.16054599151142457
+cat__Sub-Category_Copiers,0.06138168585129063
+cat__Sub-Category_Binders,0.031866638665590336
+cat__Sub-Category_Machines,0.021173730428150916
+cat__Region_East,0.010833245941173499
+cat__Region_Central,0.010486623782529273
+num__Order Year,0.009291162942697153
+num__Quantity,0.00920624717108796
+cat__State_Ohio,0.007897464390211122
+cat__Category_Office Supplies,0.007850554601766703
+cat__Category_Furniture,0.007211186989796152
+num__Order Month,0.007156943594684333
+cat__Category_Technology,0.0067823024566096065
+cat__State_Indiana,0.006710220411126848
+cat__Ship Mode_Standard Class,0.0064158251278783225
+cat__Segment_Consumer,0.004307650764345296
+cat__Ship Mode_Second Class,0.004264605580032126
+cat__Ship Mode_First Class,0.0041676013270882115
+cat__State_New York,0.003941074374182872
+cat__Sub-Category_Supplies,0.0036455235482113096
+cat__State_Texas,0.0034012895301765034
+cat__Sub-Category_Storage,0.00321742847254334
+cat__Region_South,0.00303173601269491
+cat__Sub-Category_Tables,0.0029952600341306567
+cat__Region_West,0.0027009931641725107
+cat__Segment_Corporate,0.0023253586170556262
+cat__State_California,0.002209320403655831
+cat__Segment_Home Office,0.0019130485719904106
+cat__Sub-Category_Appliances,0.0013665087927756982
+cat__Sub-Category_Phones,0.001229442417297493
+cat__State_Tennessee,0.0011007931239100592
+cat__State_Michigan,0.001054043693381004
+cat__Sub-Category_Bookcases,0.0008809549615769035
+cat__State_Pennsylvania,0.0007502335698102168
+cat__Sub-Category_Chairs,0.0007070564084413674
+cat__State_Rhode Island,0.0005877901131640945
+cat__State_Washington,0.0005595591263589314
+cat__Sub-Category_Paper,0.0004846164167167587
+cat__Sub-Category_Accessories,0.000398482879038472
+cat__Sub-Category_Furnishings,0.00033157761520771864
+cat__State_Illinois,0.00028173332993029613
+cat__Ship Mode_Same Day,0.00022776047926170888
+cat__State_Virginia,0.0001791868679976847
+cat__State_Florida,0.00010643050941682861
+cat__State_Arizona,8.911858698473599e-05
+cat__State_Utah,8.635127201209213e-05
+cat__State_Minnesota,8.390755820693796e-05
+cat__Sub-Category_Envelopes,7.615639151308002e-05
+cat__State_Oregon,7.315989572453784e-05
+cat__Sub-Category_Art,7.010237663386034e-05
+cat__State_Missouri,7.008791562532142e-05
+cat__Sub-Category_Labels,5.804258837416699e-05
+cat__State_Colorado,5.7543474166231786e-05
+cat__State_Georgia,4.8671293476963084e-05
+cat__State_North Carolina,4.1277803510195525e-05
+cat__State_New Jersey,3.912913229633567e-05
+cat__State_Wisconsin,3.5185385668058026e-05
+cat__State_Vermont,2.7336033945839104e-05
+cat__State_Maryland,2.3053945557500602e-05
+cat__State_Oklahoma,2.2534716537006786e-05
+cat__State_Delaware,1.2343809231640209e-05
+cat__State_Kentucky,1.2207529258633745e-05
+cat__State_Massachusetts,1.1873402289705852e-05
+cat__State_Louisiana,1.0127030407260976e-05
+cat__State_Connecticut,8.400622352744837e-06
+cat__State_Arkansas,7.926638531193621e-06
+cat__State_Nevada,7.852479249265143e-06
+cat__State_South Carolina,7.059942073358824e-06
+cat__State_Kansas,6.823522353692318e-06
+cat__State_Alabama,4.748855929859866e-06
+cat__Sub-Category_Fasteners,3.8339723322206725e-06
+cat__State_Mississippi,3.777580156669571e-06
+cat__State_New Hampshire,9.456986485040345e-07
+cat__State_New Mexico,9.144026092814886e-07
+cat__State_Iowa,4.3909685272307923e-07
+cat__State_Idaho,2.1061446390638668e-07
+cat__State_Nebraska,9.4670000454668e-08
+cat__State_Maine,8.216617450179367e-08
+cat__State_Montana,7.398716167956927e-08
+cat__State_South Dakota,2.142703257565328e-08
+cat__State_District of Columbia,1.7405484459927586e-08
+cat__State_North Dakota,4.139606052386177e-10
+cat__State_West Virginia,0.0
+cat__State_Wyoming,0.0
