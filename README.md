@@ -1,58 +1,172 @@
-
 # Retail Business Performance & Profitability Analysis
 
 ## Project Overview
-This project analyzes retail sales data to understand business performance, profitability, customer behavior, and product performance.
 
-## Tools & Technologies
-- Python
-- Pandas
-- Matplotlib
-- Plotly
-- Streamlit
-- Excel, SQL and Power BI (planned extensions)
+The **Retail Business Performance & Profitability Analysis** project focuses on analyzing retail sales data to understand business performance, profitability, customer behavior, and product performance.
+
+The project uses Python, SQL, Power BI, Excel, and Machine Learning techniques to transform raw sales data into meaningful business insights.
+
+## Project Objectives
+
+- Analyze overall retail sales and profit performance.
+- Identify top-performing products and categories.
+- Understand regional and customer segment performance.
+- Examine the impact of discounts on profitability.
+- Build an interactive business analytics dashboard.
+- Develop a Machine Learning model to predict order profitability.
 
 ## Dataset
-Sample Superstore dataset containing 9,994 records and 21 columns.
 
-## Key Performance Indicators
-- Total Sales: $2,297,200.86
-- Total Profit: $286,397.02
-- Total Orders: 5,009
-- Total Customers: 793
-- Profit Margin: 12.47%
+**Dataset:** Sample Superstore Dataset
 
-## Analysis Performed
-- Sales and profit by category
-- Regional performance
-- Monthly sales trends
-- Customer segment analysis
-- Product profitability
-- Discount impact on profit
-- Shipping mode analysis
-- Top 10 products by sales
+- Total Records: 9,994
+- Total Columns: 21
+- Target Variable for ML: Profit
 
-## Interactive Dashboard
-Built using Streamlit and Plotly.
+The dataset includes order details, customer information, product categories, sales, quantity, discounts, and profit.
 
-Features:
-- Region filter
-- Category filter
-- Customer segment filter
-- Date range filter
-- Interactive charts
-- Download filtered data as CSV
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- SQL
+- Power BI
+- Excel
+- Streamlit
+- Plotly
+- Scikit-learn
+- Matplotlib
+
+## Project Workflow
+
+### 1. Data Cleaning
+
+Used Python and Pandas to:
+- Check missing values.
+- Identify duplicate records.
+- Correct date formats.
+- Prepare the dataset for analysis.
+
+### 2. Exploratory Data Analysis (EDA)
+
+Analyzed:
+- Sales and profit trends.
+- Regional performance.
+- Product and category performance.
+- Customer segments.
+- Discount and profitability relationships.
+
+### 3. Business Intelligence Dashboard
+
+Developed an interactive dashboard to visualize:
+- Total Sales
+- Total Profit
+- Sales Trends
+- Regional Performance
+- Category and Sub-Category Analysis
+- Product Performance
+
+### 4. Machine Learning – Profit Prediction
+
+Developed a Random Forest Regression model to estimate the profit of a retail order.
+
+**Model Features:**
+- Sales
+- Quantity
+- Discount
+- Category
+- Sub-Category
+- Region
+- Segment
+- Ship Mode
+- State
+- Order Month
+- Order Year
+
+**Target:** Profit
+
+**Model:** Random Forest Regressor
+
+### 5. Model Evaluation
+
+The current model evaluation results are:
+
+| Metric | Random Forest |
+|---|---:|
+| Mean Absolute Error (MAE) | 27.32 |
+| Root Mean Squared Error (RMSE) | 230.39 |
+| R² Score | -0.0948 |
+
+The model was also compared with a baseline model.
+
+The Random Forest model achieved a lower MAE than the baseline. However, its negative R² score indicates that further improvement is needed.
+
+These results are experimental and should not be interpreted as guaranteed profit predictions.
+
+## Project Structure
+
+```text
+Retail_Business_Analysis/
+│
+├── 01_Dataset/
+│   └── Cleaned_Superstore.csv
+│
+├── 05_Machine_Learning/
+│   ├── profit_prediction.py
+│   ├── model_metrics.csv
+│   ├── model_comparison.csv
+│   ├── feature_importance.csv
+│   └── prediction_results.csv
+│
+├── app.py
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
 
 ## How to Run the Project
 
-1. Clone this repository.
-2. Install the required libraries:
+### Step 1: Clone the Repository
 
-   pip install -r requirements.txt
+```bash
+git clone https://github.com/Harinanancy/retail-business-performance-analysi.git
+```
 
-3. Run the dashboard:
+### Step 2: Open the Project Folder
 
-   streamlit run app.py
+```bash
+cd retail-business-performance-analysi
+```
 
-## Project Status
-Python data cleaning, exploratory data analysis and the Streamlit dashboard are completed. Excel, SQL and Power BI extensions are planned.
+### Step 3: Install Required Libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 4: Run the Streamlit Dashboard
+
+```bash
+streamlit run app.py
+```
+
+### Step 5: Run the Machine Learning Model
+
+```bash
+python 05_Machine_Learning/profit_prediction.py
+```
+
+## Future Improvements
+
+- Improve Machine Learning model performance.
+- Experiment with Gradient Boosting and other regression algorithms.
+- Investigate extreme profit and loss values.
+- Perform further feature engineering.
+- Improve prediction accuracy using appropriate evaluation methods.
+
+## Conclusion
+
+This project combines data analytics, business intelligence, and Machine Learning to understand retail business performance and profitability.
+
+It demonstrates practical skills in data cleaning, exploratory data analysis, dashboard development, model building, and model evaluation.
